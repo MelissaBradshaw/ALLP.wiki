@@ -1,1 +1,2 @@
-- DHSI Code Funbook
+- DHSI Code Funbook (TEI template materials)
+- Rebecca J. Parker (TEI consultation and template materials)
