@@ -11,4 +11,4 @@ Dr. Melissa Bradshaw - she/her/hers - [@melissabradshaw](https://github.com/Meli
 - Caroline McCraw - she/her/hers - [@cmccraw](https://github.com/cmccraw) - CCM
 - Zachary Stella - he/him/his - [@zmstell](https://github.com/zmstell) - ZS
 - Xiolin Sun - he/him/his - [@xsun93](https://github.com/xsun93) - XS
-- Anthony Shoplik - he/him/his - [@anthonyshoplik](https://github.com/anthonyshoplik] - AJS
+- Anthony Shoplik - he/him/his - [@anthonyshoplik](https://github.com/anthonyshoplik) - AJS
