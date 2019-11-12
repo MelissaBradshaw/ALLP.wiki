@@ -7,7 +7,7 @@ Dr. Melissa Bradshaw - she/her/hers - [@melissabradshaw](https://github.com/Meli
 
 ## Fall 2019 DIGH 500 Practicum
 - Ericka Christie - she/her/hers - [@echristie111](https://github.com/echristie111) - ENC
-  - Social Media Coordinater, Encoding Standards Developer
+  - Social Media Coordinator, Encoding Standards Developer
 - Samantha Lepak - she/her/hers - [@samanthalepak](https://github.com/samanthalepak) - SL
   - Researcher, Glossary Developer
 - Caroline McCraw - she/her/hers - [@cmccraw](https://github.com/cmccraw) - CCM
