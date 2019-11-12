@@ -1,4 +1,4 @@
-## Project Director
+## Editor & Project Director
 Dr. Melissa Bradshaw - she/her/hers - [@melissabradshaw](https://github.com/MelissaBradshaw) - MB
 
 ## Summer 2019 Transcribers
