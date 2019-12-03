@@ -1,3 +1,4 @@
 - DHSI Code Funbook (TEI template materials)
 - [Rebecca J. Parker](https://github.com/RJP43) (TEI consultation and template materials)
 - [Digital Mitford](https://digitalmitford.org/) (Encoding guidance & inspiration)
+- [Emily Datskou](https://github.com/emilydatskou) (Project management consultation)
