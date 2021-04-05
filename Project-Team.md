@@ -1,6 +1,8 @@
 ## Editor & Project Director
 **Dr. Melissa Bradshaw** - she/her/hers - [@melissabradshaw](https://github.com/MelissaBradshaw) - MB
 
+
+
 ## Summer 2018 Transcribers
 - **Xiamara Hohman**
 - **Wren Romero**
