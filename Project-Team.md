@@ -11,7 +11,7 @@
 - **Xiamara Hohman** | she/her/hers | [2019 - present]
   - _Transcriber, Encoder_
 - **Samantha Lepak** | she/her/hers | [@samanthalepak](https://github.com/samanthalepak) (SL) | [2019 - present]
-  - _Researcher, Glossary Developer_
+  - _Researcher, Glossary Developer, Fall 2019 DIGH 500 Practicum_
 - **Prakruti Maniar** | she/her/hers | [@PrakrutiM](https://github.com/PrakrutiM) | [2020 - present]
   - _CTSDH Fellow, Encoder_
 - **Caroline McCraw** | she/her/hers | [@cmccraw](https://github.com/cmccraw) (CCM) | [2019 - 2020]
@@ -21,8 +21,8 @@
 - **Wren Romero** | she/her/hers | [2019 - present]
   - _Transcriber_
 - **Anthony Shoplik** | he/him/his | [@anthonyshoplik](https://github.com/anthonyshoplik) (AJS) | [2019 - present]
-  - _Transcriber_
+  - _Transcriber, Fall 2019 DIGH 500 Practicum_
 - **Zachary Stella** | he/him/his | [@zmstell](https://github.com/zmstell) (ZS) | [2019]
-  - _Researcher, Site Index Developer_
+  - _Researcher, Site Index Developer, Fall 2019 DIGH 500 Practicum_
 - **Xiolin Sun** | he/him/his | [@xsun93](https://github.com/xsun93) (XS) | [2019 - 2020]
-  - _UI Designer_
+  - _UI Designer, Fall 2019 DIGH 500 Practicum_
