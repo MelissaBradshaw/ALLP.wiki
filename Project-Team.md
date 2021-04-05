@@ -3,19 +3,26 @@
 
 
 
-## Summer 2018 Transcribers
-- **Xiamara Hohman**
-- **Wren Romero**
-
-## Fall 2019 DIGH 500 Practicum
-- **Ericka Christie** - she/her/hers - [@echristie111](https://github.com/echristie111) - ENC
-  - _Social Media Coordinator, Encoding Standards Developer_
-- **Samantha Lepak** - she/her/hers - [@samanthalepak](https://github.com/samanthalepak) - SL
+## Team
+- **Ericka Christie** | she/her/hers | [@echristie111](https://github.com/echristie111) (ENC) | [2019]
+  - _Social Media Coordinator, Encoding Standards Developer, Fall 2019 DIGH 500 Practicum_
+- **Orion Elrod** | he/him/his | [@orionelrod](https://github.com/orionelrod) | [2020 - present]
+  - _Provost Research Fellow_
+- **Xiamara Hohman** | she/her/hers | [2019 - present]
+  - _Transcriber, Encoder_
+- **Samantha Lepak** | she/her/hers | [@samanthalepak](https://github.com/samanthalepak) (SL) | [2019 - present]
   - _Researcher, Glossary Developer_
-- **Caroline McCraw** - she/her/hers - [@cmccraw](https://github.com/cmccraw) - CCM
-  - _Project Manager, Encoding Standards Developer_
-- **Zachary Stella** - he/him/his - [@zmstell](https://github.com/zmstell) - ZS
+- **Prakruti Maniar** | she/her/hers | [@PrakrutiM](https://github.com/PrakrutiM) | [2020 - present]
+  - _CTSDH Fellow, Encoder_
+- **Caroline McCraw** | she/her/hers | [@cmccraw](https://github.com/cmccraw) (CCM) | [2019 - 2020]
+  - _Project Manager (2019 - 2020 ), Encoding Standards Developer, Fall 2019 DIGH 500 Practicum_
+- **Danielle Richards** | she/her/hers | [@daniellerichards](https://github.com/daniellerichards) | [2020 - present]
+  - _Project Manager (2020 - present)_
+- **Wren Romero** | she/her/hers | [2019 - present]
+  - _Transcriber_
+- **Anthony Shoplik** | he/him/his | [@anthonyshoplik](https://github.com/anthonyshoplik) (AJS) | [2019 - present]
+  - _Transcriber_
+- **Zachary Stella** | he/him/his | [@zmstell](https://github.com/zmstell) (ZS) | [2019]
   - _Researcher, Site Index Developer_
-- **Xiolin Sun** - he/him/his - [@xsun93](https://github.com/xsun93) - XS
-  - _Prototype Designer_
-- **Anthony Shoplik** - he/him/his - [@anthonyshoplik](https://github.com/anthonyshoplik) - AJS
+- **Xiolin Sun** | he/him/his | [@xsun93](https://github.com/xsun93) (XS) | [2019 - 2020]
+  - _UI Designer_
