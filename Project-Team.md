@@ -7,7 +7,7 @@
 - **Ericka Christie** | she/her/hers | [@echristie111](https://github.com/echristie111) (ENC) | [2019]
   - _Social Media Coordinator, Encoding Standards Developer, Fall 2019 DIGH 500 Practicum_
 - **Orion Elrod** | he/him/his, they/them/their | [@orionelrod](https://github.com/orionelrod) | [2020 - present]
-  - _Provost Research Fellow_
+  - _Provost Research Fellow, Transcriber, Encoder_
 - **Xiamara Hohman** | she/her/hers | [2019 - present]
   - _Transcriber, Encoder_
 - **Samantha Lepak** | she/her/hers | [@samanthalepak](https://github.com/samanthalepak) (SL) | [2019 - present]
