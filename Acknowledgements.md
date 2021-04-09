@@ -8,6 +8,6 @@ This project would not be possible without the inspiration, guidance, and collab
 - [Elizabeth Hopwood](https://github.com/lizziehop)
 - [Gabriel Hankins](https://github.com/gchankins)
 
-_ALLP is grateful for the support of the [Center for Textual Studies and Digital Humanities](https://www.luc.edu/ctsdh/) (Loyola University Chicago), Loyola University Office of Research Services, and The National Endowment for the Humanities and the Andrew W. Mellon Foundation._
+_ALLP is grateful for the support of the [Center for Textual Studies and Digital Humanities](https://www.luc.edu/ctsdh/) (Loyola University Chicago), Loyola University Office of Research Services, [The Modernist Studies Association](https://msa.press.jhu.edu/) and The National Endowment for the Humanities and the Andrew W. Mellon Foundation._
 
 
