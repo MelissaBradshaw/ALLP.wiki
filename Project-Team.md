@@ -8,6 +8,8 @@
   - _Social Media Coordinator, Encoding Standards Developer, Fall 2019 DIGH 500 Practicum_
 - **Orion Elrod** | he/him/his, they/them/their | [@orionelrod](https://github.com/orionelrod) | [2020 - present]
   - _Provost Research Fellow, Transcriber, Encoder_
+- **Alin Haberle** | (AH) | 2022 - present]
+  - _Transcriber_
 - **Xiamara Hohman** | she/her/hers | [2019 - present]
   - _Transcriber, Encoder_
 - **Samantha Lepak** | she/her/hers | [@samanthalepak](https://github.com/samanthalepak) (SL) | [2019 - present]
@@ -16,13 +18,28 @@
   - _CTSDH Fellow, Encoder_
 - **Caroline McCraw** | she/her/hers | [@cmccraw](https://github.com/cmccraw) (CCM) | [2019 - 2020]
   - _Project Manager (2019 - 2020 ), Encoding Standards Developer, Fall 2019 DIGH 500 Practicum_
+- **Alana Murphy** | [2022 - present]
+  - _Transcriber_
+- **Tori O'Dea** | she/her/hers | [2022 - present]
+  - _Transcriber_
+- **Julia Paella** | she/her/hers | [2022 -  present]
+  - _Intern, Transcriber_
 - **Danielle Richards** | she/her/hers | [@daniellerichards](https://github.com/daniellerichards) | [2020 - present]
   - _Project Manager (2020 - present)_
 - **Wren Romero** | she/her/hers | [2019 - present]
   - _Transcriber_
+- **Nicole Salama** | she/her/hers | [2022 - present]
+  - _Transcriber_
 - **Anthony Shoplik** | he/him/his | [@anthonyshoplik](https://github.com/anthonyshoplik) (AJS) | [2019 - present]
   - _Transcriber, Fall 2019 DIGH 500 Practicum_
+- **Jordan Smith** | [2022 - present]
+  - _Transcriber_
 - **Zachary Stella** | he/him/his | [@zmstell](https://github.com/zmstell) (ZS) | [2019]
   - _Researcher, Site Index Developer, Fall 2019 DIGH 500 Practicum_
 - **Xiolin Sun** | he/him/his | [@xsun93](https://github.com/xsun93) (XS) | [2019 - 2020]
   - _UI Designer, Fall 2019 DIGH 500 Practicum_
+- **Valerie Wallace** | she/her/hers | (VM) | [2022 - present]
+  - _UI Designer_
+- **Amal Zaman** | [2022 - present]
+  - _Transcriber_
+
