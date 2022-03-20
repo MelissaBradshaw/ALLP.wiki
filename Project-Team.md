@@ -8,7 +8,7 @@
   - _Social Media Coordinator, Encoding Standards Developer, Fall 2019 DIGH 500 Practicum_
 - **Orion Elrod** | he/him/his, they/them/their | [@orionelrod](https://github.com/orionelrod) | [2020 - present]
   - _Provost Research Fellow, Transcriber, Encoder_
-- **Alin Haberle** | (AH) | 2022 - present]
+- **Alin Haberle** | she/her/hers | 2022 - present]
   - _Transcriber_
 - **Xiamara Hohman** | she/her/hers | [2019 - present]
   - _Transcriber, Encoder_
@@ -32,7 +32,7 @@
   - _Transcriber_
 - **Anthony Shoplik** | he/him/his | [@anthonyshoplik](https://github.com/anthonyshoplik) (AJS) | [2019 - present]
   - _Transcriber, Fall 2019 DIGH 500 Practicum_
-- **Jordan Smith** | [2022 - present]
+- **Jordan Smith** | she/her/hers |[2022 - present]
   - _Transcriber_
 - **Zachary Stella** | he/him/his | [@zmstell](https://github.com/zmstell) (ZS) | [2019]
   - _Researcher, Site Index Developer, Fall 2019 DIGH 500 Practicum_
