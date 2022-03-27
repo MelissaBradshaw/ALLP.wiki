@@ -17,7 +17,7 @@
   - _Social Media Coordinator, Encoding Standards Developer, Fall 2019 DIGH 500 Practicum_
 - **Orion Elrod** | he/him/his, they/them/their | [@orionelrod](https://github.com/orionelrod) | [2020 - present]
   - _Provost Research Fellow, Transcriber, Encoder_
-- **Alin Haberle** | she/her/hers | 2022 - present]
+- **Alin Haberle** | she/her/hers | [2022 - present]
   - _Transcriber_
 - **Xiamara Hohman** | she/her/hers | [2019 - present]
   - _Transcriber, Encoder_
@@ -27,7 +27,7 @@
   - _CTSDH Fellow, Encoder_
 - **Caroline McCraw** | she/her/hers | [@cmccraw](https://github.com/cmccraw) (CCM) | [2019 - 2020]
   - _Project Manager (2019 - 2020 ), Encoding Standards Developer, Fall 2019 DIGH 500 Practicum_
-- **Alana Murphy** | [2022 - present]
+- **Alana Murphy** | she/her/hers | [2022 - present]
   - _Transcriber_
 - **Tori O'Dea** | she/her/hers | [2022 - present]
   - _Transcriber_
@@ -47,6 +47,5 @@
   - _UI Designer, Fall 2019 DIGH 500 Practicum_
 - **Valerie Wallace** | she/her/hers | (VM) | [2022 - present]
   - _UI Designer_
-- **Amal Zaman** | [2022 - present]
-  - _Transcriber_
+
 
