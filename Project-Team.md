@@ -1,7 +1,16 @@
 ## Editor & Project Director
-**Dr. Melissa Bradshaw** - she/her/hers - [@melissabradshaw](https://github.com/MelissaBradshaw) - MB
+**Dr. Melissa Bradshaw, Loyola University Chicago** - she/her/hers - [@melissabradshaw](https://github.com/MelissaBradshaw) - MB
 
+## Project Manager
+**Danielle Richards** | she/her/hers | [@daniellerichards](https://github.com/daniellerichards) | [2020 - present]
 
+## Editorial Board
+- **Dr. Sarah Parker, University of Loughborough** | she/her/hers | [2022 - present]
+  - _Co-editor_
+- **Dr. Hannah Roche, York University** | she/her/hers | [2022-present]
+  _ _Co-editor_
+- **Dr. Anne E. Fernald, Fordham University** | she/her/hers | [2022-present]
+  - _Consulting Editor_
 
 ## Team
 - **Ericka Christie** | she/her/hers | [@echristie111](https://github.com/echristie111) (ENC) | [2019]
@@ -24,8 +33,6 @@
   - _Transcriber_
 - **Julia Paella** | she/her/hers | [2022 -  present]
   - _Intern, Transcriber_
-- **Danielle Richards** | she/her/hers | [@daniellerichards](https://github.com/daniellerichards) | [2020 - present]
-  - _Project Manager (2020 - present)_
 - **Wren Romero** | she/her/hers | [2019 - present]
   - _Transcriber_
 - **Nicole Salama** | she/her/hers | [2022 - present]
