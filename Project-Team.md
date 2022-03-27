@@ -8,7 +8,7 @@
 - **Dr. Sarah Parker, University of Loughborough** | she/her/hers | [2022 - present]
   - _Co-editor_
 - **Dr. Hannah Roche, York University** | she/her/hers | [2022-present]
-  _ _Co-editor_
+  - _Co-editor_
 - **Dr. Anne E. Fernald, Fordham University** | she/her/hers | [2022-present]
   - _Consulting Editor_
 
