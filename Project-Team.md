@@ -43,7 +43,7 @@
   - _Transcriber_
 - **Zachary Stella** | he/him/his | [@zmstell](https://github.com/zmstell) (ZS) | [2019]
   - _Researcher, Site Index Developer, Fall 2019 DIGH 500 Practicum_
-- **Xiolin Sun** | he/him/his | [@xsun93](https://github.com/xsun93) (XS) | [2019 - 2020]
+- **Xiaolin Sun** | he/him/his | [@xsun93](https://github.com/xsun93) (XS) | [2019 - 2020]
   - _UI Designer, Fall 2019 DIGH 500 Practicum_
 - **Valerie Wallace** | she/her/hers | (VM) | [2022 - present]
   - _UI Designer_
