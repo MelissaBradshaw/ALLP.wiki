@@ -31,13 +31,15 @@
   - _Transcriber_
 - **Tori O'Dea** | she/her/hers | [2022 - present]
   - _Transcriber_
-- **Julia Paella** | she/her/hers | [2022 -  present]
+- **Felix Oke** | he/his/him | [2022 - present]
+  - _Encoding Standards Developer_
+- **Julia Paella** | she/her/hers | [2022]
   - _Intern, Transcriber_
 - **Wren Romero** | she/her/hers | [2019 - present]
   - _Transcriber_
 - **Nicole Salama** | she/her/hers | [2022 - present]
   - _Transcriber_
-- **Anthony Shoplik** | he/him/his | [@anthonyshoplik](https://github.com/anthonyshoplik) (AJS) | [2019 - present]
+- **Anthony Shoplik** | he/him/his | [@anthonyshoplik](https://github.com/anthonyshoplik) (AJS) | [2019 - 2021]
   - _Transcriber, Fall 2019 DIGH 500 Practicum_
 - **Jordan Smith** | she/her/hers |[2022 - present]
   - _Transcriber_
