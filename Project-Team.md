@@ -2,7 +2,7 @@
 **Dr. Melissa Bradshaw, Loyola University Chicago** | she/her/hers | [@melissabradshaw](https://github.com/MelissaBradshaw) - MB
 
 ## Co-Director
-**Dr. George Thiruvathukal, Loyola University Chicago** | he/him/his | [@gkthiruvathukal] (https://github.com/gkthiruvathukal) - GT
+**Dr. George Thiruvathukal, Loyola University Chicago** | he/him/his | [@gkthiruvathukal](https://github.com/gkthiruvathukal) - GT
 
 ## Project Manager
 **Danielle Richards** | she/her/hers | [@daniellerichards](https://github.com/daniellerichards) | [2020 - present]
