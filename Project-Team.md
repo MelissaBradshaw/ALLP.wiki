@@ -5,7 +5,7 @@
 **Dr. George Thiruvathukal, Loyola University Chicago** | he/him/his | [@gkthiruvathukal](https://github.com/gkthiruvathukal) - GT
 
 ## Project Manager
-**Danielle Richards** | she/her/hers | [@daniellerichards](https://github.com/daniellerichards) | [2020 - present]
+**Danielle Nasenbeny** | she/her/hers | [@daniellerichards](https://github.com/daniellerichards) | [2020 - present]
 
 ## Editorial Board
 - **Dr. Sarah Parker, University of Loughborough** | she/her/hers | [2022 - present]
@@ -16,6 +16,8 @@
   - _Consulting Editor_
 
 ## Team
+-**Oriane Chevalier** | she/her/hers | [2023 - present]
+  - _Translator, Transcriber_
 - **Ericka Christie** | she/her/hers | [@echristie111](https://github.com/echristie111) (ENC) | [2019]
   - _Social Media Coordinator, Encoding Standards Developer, Fall 2019 DIGH 500 Practicum_
 - **Orion Elrod** | he/him/his, they/them/their | [@orionelrod](https://github.com/orionelrod) | [2020 - present]
