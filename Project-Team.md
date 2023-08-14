@@ -16,7 +16,7 @@
   - _Consulting Editor_
 
 ## Team
--**Oriane Chevalier** | she/her/hers | [2023 - present]
+- **Oriane Chevalier** | she/her/hers | [2023 - present]
   - _Translator, Transcriber_
 - **Ericka Christie** | she/her/hers | [@echristie111](https://github.com/echristie111) (ENC) | [2019]
   - _Social Media Coordinator, Encoding Standards Developer, Fall 2019 DIGH 500 Practicum_
