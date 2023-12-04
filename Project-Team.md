@@ -17,7 +17,7 @@
 
 ## Team
 - **Rayne Broach** | [2023 - present]
-  - _Encoder_
+  - _Encoder, Digital Editor_
 - **Oriane Chevalier** | she/her/hers | [2023 - present]
   - _Translator, Transcriber_
 - **Ericka Christie** | she/her/hers | [@echristie111](https://github.com/echristie111) (ENC) | [2019]
@@ -33,7 +33,7 @@
 - **Xiamara Hohman** | she/her/hers | [2019 - present]
   - _Transcriber, Encoder_
 - **Caroline Houser** | [2023]
-  - Encoder, Fall 2023 DIGH 500 Practicum_
+  - _Encoder, Fall 2023 DIGH 500 Practicum_
 - **Jeremiah Lateef** | [2023]
   - _Encoder, Fall 2023 DIGH 500 Practicum_
 - **Samantha Lepak** | she/her/hers | [@samanthalepak](https://github.com/samanthalepak) (SL) | [2019 - present]
@@ -47,7 +47,7 @@
 - **Alana Murphy** | she/her/hers | [2022 - present]
   - _Transcriber_
 - **Tori O'Dea** | she/her/hers | [2022 - present]
-  - _Transcriber_
+  - _Transcriber, Encoder, Technical Editor_
 - **Felix Oke** | he/his/him | [2022 - present]
   - _Encoding Standards Developer_
 - **Julia Paella** | she/her/hers | [2022]
