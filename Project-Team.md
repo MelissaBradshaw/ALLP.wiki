@@ -16,20 +16,32 @@
   - _Consulting Editor_
 
 ## Team
+- **Rayne Broach** | [2023 - present]
+  - _Encoder_
 - **Oriane Chevalier** | she/her/hers | [2023 - present]
   - _Translator, Transcriber_
 - **Ericka Christie** | she/her/hers | [@echristie111](https://github.com/echristie111) (ENC) | [2019]
   - _Social Media Coordinator, Encoding Standards Developer, Fall 2019 DIGH 500 Practicum_
-- **Orion Elrod** | he/him/his, they/them/their | [@orionelrod](https://github.com/orionelrod) | [2020 - present]
+- **Ria De** | [2023]
+  - _Encoder, Fall 2023 DIGH 500 Practicum_
+- **Consuelo Diaz De Valdes Navarrete** | [2023]
+  - _Encoder, Fall 2023 DIGH 500 Practicum_
+- **Orion Elrod** | he/him/his, they/them/their | [@orionelrod](https://github.com/orionelrod) | [2020 - 2022]
   - _Provost Research Fellow, Transcriber, Encoder_
-- **Alin Haberle** | she/her/hers | [2022 - present]
+- **Alin Haberle** | she/her/hers | [2022 - 2023]
   - _Transcriber_
 - **Xiamara Hohman** | she/her/hers | [2019 - present]
   - _Transcriber, Encoder_
+- **Caroline Houser** | [2023]
+  - Encoder, Fall 2023 DIGH 500 Practicum_
+- **Jeremiah Lateef** | [2023]
+  - _Encoder, Fall 2023 DIGH 500 Practicum_
 - **Samantha Lepak** | she/her/hers | [@samanthalepak](https://github.com/samanthalepak) (SL) | [2019 - present]
-  - _Researcher, Glossary Developer, Fall 2019 DIGH 500 Practicum_
+  - _Researcher, Transcriber, Fall 2019 DIGH 500 Practicum_
 - **Prakruti Maniar** | she/her/hers | [@PrakrutiM](https://github.com/PrakrutiM) | [2020 - present]
   - _CTSDH Fellow, Encoder_
+- **Taylor Mansheim** | [2023]
+  - _Encoder, Fall 2023 DIGH 500 Practicum_
 - **Caroline McCraw** | she/her/hers | [@cmccraw](https://github.com/cmccraw) (CCM) | [2019 - 2020]
   - _Project Manager (2019 - 2020 ), Encoding Standards Developer, Fall 2019 DIGH 500 Practicum_
 - **Alana Murphy** | she/her/hers | [2022 - present]
@@ -52,7 +64,11 @@
   - _Researcher, Site Index Developer, Fall 2019 DIGH 500 Practicum_
 - **Xiaolin Sun** | he/him/his | [@xsun93](https://github.com/xsun93) (XS) | [2019 - 2020]
   - _UI Designer, Fall 2019 DIGH 500 Practicum_
+- **Shwetha Vaidyanathan** | [2023]
+  - _Encoder, Fall 2023 DIGH 500 Practicum_
 - **Valerie Wallace** | she/her/hers | (VM) | [2022 - present]
   - _UI Designer_
+- **Brianna Wright** | [2023]
+  - _Encoder, Fall 2023 DIGH 500 Practicum_
 
 
