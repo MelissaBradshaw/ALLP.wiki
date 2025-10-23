@@ -47,7 +47,7 @@
 - **Alana Murphy** | she/her/hers | [2022 - present]
   - _Transcriber_
 - **Brianne Neptin** | she/her/hers | [2025 - present]
-  -_Transcriber_
+  - _Transcriber_
 - **Tori O'Dea** | she/her/hers | [2022 - present]
   - _Transcriber, Encoder, Technical Editor_
 - **Felix Oke** | he/his/him | [2022 - present]
