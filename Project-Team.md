@@ -16,8 +16,12 @@
   - _Consulting Editor_
 
 ## Team
+- **Tim Bertucci** | [2025]
+  - _Encoder, Spring 2025 DIGH 500 Practicum_
 - **Rayne Broach** | [2023 - present]
   - _Encoder, Digital Editor_
+- **Amada Castillo** | [2025]
+  - _Encoder, Spring 2025 DIGH 500 Practicum_
 - **Oriane Chevalier** | she/her/hers | [2023 - present]
   - _Translator, Transcriber_
 - **Ericka Christie** | she/her/hers | [@echristie111](https://github.com/echristie111) (ENC) | [2019]
@@ -30,7 +34,7 @@
   - _Provost Research Fellow, Transcriber, Encoder_
 - **Alin Haberle** | she/her/hers | [2022 - 2023]
   - _Transcriber_
-- **Xiamara Hohman** | she/her/hers | [2019 - present]
+- **Xiamara Hohman** | she/her/hers | [2019 - 2025]
   - _Transcriber, Encoder_
 - **Caroline Houser** | [2023]
   - _Encoder, Fall 2023 DIGH 500 Practicum_
@@ -50,17 +54,21 @@
   - _Transcriber_
 - **Tori O'Dea** | she/her/hers | [2022 - present]
   - _Transcriber, Encoder, Technical Editor_
-- **Felix Oke** | he/his/him | [2022 - present]
+- **Felix Oke** | he/his/him | [2022 - 2025]
   - _Encoding Standards Developer_
 - **Julia Paella** | she/her/hers | [2022]
   - _Intern, Transcriber_
-- **Wren Romero** | she/her/hers | [2019 - present]
-  - _Transcriber_
-- **Nicole Salama** | she/her/hers | [2022 - present]
+- **Katrina Partlow** | she/her/hers | [2025]
+  - _Encoder, Spring 2025 DIGH 500 Practicum_
+- **Haley Ramirez** | she/her/hers | [2025]
+  - _Encoder, Spring 2025 DIGH 500 Practicum_
+- **Wren Romero** | she/her/hers | [2019 - 2025]
   - _Transcriber_
 - **Anthony Shoplik** | he/him/his | [@anthonyshoplik](https://github.com/anthonyshoplik) (AJS) | [2019 - 2021]
   - _Transcriber, Fall 2019 DIGH 500 Practicum_
-- **Jordan Smith** | she/her/hers |[2022 - present]
+- **Mary Sisk** | she/her/hers | [2024-2025]
+  - _Provosts Research Fellow, Researcher, Transcriber_
+- **Jordan Smith** | she/her/hers |[2022 - 2024]
   - _Transcriber_
 - **Zachary Stella** | he/him/his | [@zmstell](https://github.com/zmstell) (ZS) | [2019]
   - _Researcher, Site Index Developer, Fall 2019 DIGH 500 Practicum_
@@ -68,7 +76,7 @@
   - _UI Designer, Fall 2019 DIGH 500 Practicum_
 - **Shwetha Vaidyanathan** | [2023]
   - _Encoder, Fall 2023 DIGH 500 Practicum_
-- **Valerie Wallace** | she/her/hers | (VM) | [2022 - present]
+- **Valerie Wallace** | she/her/hers | (VM) | [2022 - 2023]
   - _UI Designer_
 - **Brianna Wright** | [2023]
   - _Encoder, Fall 2023 DIGH 500 Practicum_
