@@ -64,6 +64,8 @@
   - _Encoder, Spring 2025 DIGH 500 Practicum_
 - **Wren Romero** | she/her/hers | [2019 - 2025]
   - _Transcriber_
+- **Meredith Sauer** | [2025]
+  - _Encoder, Spring 2025 DIGH 500 Practicum_
 - **Anthony Shoplik** | he/him/his | [@anthonyshoplik](https://github.com/anthonyshoplik) (AJS) | [2019 - 2021]
   - _Transcriber, Fall 2019 DIGH 500 Practicum_
 - **Mary Sisk** | she/her/hers | [2024-2025]
