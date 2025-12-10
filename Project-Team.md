@@ -4,6 +4,9 @@
 ## Co-Director
 **Dr. George Thiruvathukal, Loyola University Chicago** | he/him/his | [@gkthiruvathukal](https://github.com/gkthiruvathukal) - GT
 
+## Co-Director
+**Dr. Elizabeth Hopwood, Loyola University Chicago** | she/her/hers | 
+
 ## Project Manager
 **Danielle Nasenbeny** | she/her/hers | [@daniellerichards](https://github.com/daniellerichards) | [2020 - present]
 
